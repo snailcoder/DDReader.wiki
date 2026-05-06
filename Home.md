@@ -1,1 +1,1 @@
-Welcome to the DrDD wiki!
+Welcome to the DDReader wiki!
